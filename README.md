@@ -155,6 +155,7 @@ https://github.com/elceef/dnstwist | DNSTwist — find phishing/typosquat domain
 https://dnstwister.report/ | DNSTwister — online domain twist checker
 https://andreacristaldi.github.io/APTmap/ | Global map of APT actors
 https://whatsmyname.app/ | Username search across platforms `[BOT-BLOCK - use in browser]`
+https://usersearch.com/ | UserSearch — professional username, email and phone research across public and premium data in one platform; some username searches need no account, full access requires an approved professional account (18+), and premium data is paid
 https://10minutemail.com/ | 10-minute burner email
 https://freephonenum.com/ | Free temporary phone numbers
 https://www.opencve.io/welcome | OpenCVE notifications `[404 - try https://www.opencve.io/]`
